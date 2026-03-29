@@ -1,4 +1,4 @@
-# STA521 Final Project – Earthquake Damage Prediction
+# Earthquake Damage Prediction
 
 ## Overview
 This project focuses on predicting building damage severity following the 2015 Nepal earthquake, one of the most destructive natural disasters in recent history. The dataset contains building and geographic features collected after the disaster.
@@ -40,7 +40,7 @@ Performance evaluated on a held-out test set:
 | CatBoost | 0.817 | 0.849 |
 | XGBoost | **0.827** | **0.857** |
 
-👉 **Best model: XGBoost**
+**Best model: XGBoost**
 
 ## Key Insights
 - Tree-based models significantly outperform linear models
